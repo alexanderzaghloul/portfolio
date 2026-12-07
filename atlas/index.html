@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#173d33">
+    <title>ATLAS at AXA Partners | Alexander Zaghloul</title>
+    <meta name="description" content="Alexander Zaghloul’s AXA Partners finance operations case study, with interactive KPI reporting, payment exceptions and account-level review.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ATLAS at AXA Partners | Alexander Zaghloul">
+    <meta property="og:description" content="Alexander Zaghloul’s AXA Partners finance operations case study, with interactive KPI reporting, payment exceptions and account-level review.">
+    <meta property="og:image" content="https://alexanderzaghloul.github.io/portfolio/assets/alexander-zaghloul-1020.webp">
+    <meta property="og:image:alt" content="Portrait of Alexander Zaghloul">
+    <meta property="og:url" content="https://alexanderzaghloul.github.io/portfolio/atlas/">
+    <link rel="canonical" href="https://alexanderzaghloul.github.io/portfolio/atlas/">
+    <link rel="icon" href="../assets/az-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../folio.css">
+    <script defer src="../folio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="hairline"></div>
+    <header class="mast">
+      <div class="wrap navrow">
+        <a class="identity" href="../" aria-label="Alexander Zaghloul, home">
+          <span class="monogram" aria-hidden="true">az</span>
+          <span>Alexander Zaghloul</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="../#flagship">Work</a>
+          <a href="../healthcare/">Healthcare</a>
+          <a href="../#systems">Projects</a>
+          <a href="../#profile">Experience</a>
+          <a class="nav-contact" href="../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="case-hero">
+        <div class="wrap">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="../#flagship">Selected work</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">AXA Partners</span>
+          </nav>
+          <div class="case-intro">
+            <div>
+              <p class="eyebrow">AXA Partners</p>
+              <h1>ATLAS</h1>
+              <p class="deck">I built a finance reporting tool around a question that came up in accounts receivable: when an invoice looks overdue, who needs to act, and what evidence do they need?</p>
+              <div class="actions">
+                <a class="button" href="../atlas-demo/">Launch ATLAS demo</a>
+                <a class="textlink" href="../kpi-workbench/">Open KPI Workbench</a>
+              </div>
+            </div>
+            <dl class="facts">
+              <div>
+                <dt>Role</dt>
+                <dd>Finance Intern</dd>
+              </div>
+              <div>
+                <dt>Coverage</dt>
+                <dd>United States &amp; Canada</dd>
+              </div>
+              <div>
+                <dt>Period</dt>
+                <dd>August – November 2026</dd>
+              </div>
+              <div>
+                <dt>Reporting volume</dt>
+                <dd>17,900+ records per month</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="wrap reading">
+        <aside>
+          <nav class="rail" aria-label="On this page">
+            <p class="eyebrow">On this page</p>
+            <a class="" href="#mandate">Reporting mandate</a>
+            <a class="" href="#build">Inside the workflow</a>
+            <a class="" href="#accounts">Account-level analysis</a>
+            <a class="" href="#software">Explore the software</a>
+            <a class="" href="#outcome">Outcome &amp; lessons</a>
+            <a class="" href="#ap-design">AP automation design</a>
+          </nav>
+        </aside>
+        <div class="casebody">
+          <section class="chapter" id="mandate">
+            <h2>Four processes. Four different questions.</h2>
+            <p>At AXA Partners, I combined PeopleSoft exports with operational data to report on both sides of the cash cycle. Provider payment timing, client invoicing, collections and cash posting each needed their own definition. A late provider payment and an unapplied customer receipt can both age, but the people able to resolve them are different.</p>
+            <div class="datatable">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Reporting stream</th>
+                    <th scope="col">Question behind the KPI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Provider payments</th>
+                    <td>How long did paid items take, and which open items need investigation?</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Client invoicing</th>
+                    <td>Where did billing fall outside the target window, and which records explain it?</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Collections</th>
+                    <td>Which aged receivables still require a customer follow-up?</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Cash posting</th>
+                    <td>Which receipts still need to be matched and posted against the right balance?</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>My deliverable to finance and AR leadership was an account-level explanation of the exceptions behind the monthly totals. That distinction shaped the design of the software.</p>
+          </section>
+          <section class="chapter" id="build">
+            <h2>Building ATLAS</h2>
+            <p>I first proposed a pilot for a recurring finance workflow. I then built the JavaScript prototype, showed the workflow to stakeholders and refined it with their feedback. The case began with a report and ended with a place to track the next action.</p>
+            <ol class="method">
+              <li>
+                <h3>Import the source</h3>
+                <p>Load CSV or Excel extracts, review the reporting period and establish which records belong in the calculation.</p>
+              </li>
+              <li>
+                <h3>Calculate and inspect</h3>
+                <p>Compute KPIs consistently and render interactive charts. Move from the overall result to the records that missed the rule.</p>
+              </li>
+              <li>
+                <h3>Reconcile the exception</h3>
+                <p>Review aging, remittance and posting evidence at the account level. Export fallout records for a closer look with finance or AR.</p>
+              </li>
+              <li>
+                <h3>Assign the follow-up</h3>
+                <p>Capture the issue in the Resolution Desk so a reviewer can see the owner, next step and status alongside the original finding.</p>
+              </li>
+            </ol>
+            <p>The pilot proposal also explored AI-assisted drafting of commentary after figures had been verified. I treated that as a possible extension, with financial judgments and approvals reserved for the reviewer.</p>
+          </section>
+          <section class="chapter" id="accounts">
+            <h2>A balance can be right and still tell the wrong story.</h2>
+            <p>Consider this invented account. An analyst sees an $8,400 invoice outstanding. A matching receipt is visible in a remittance file but is still unapplied. A collections call and a cash-posting review would send the same balance to two different people.</p>
+            <div class="datatable">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Illustrative record</th>
+                    <th scope="col">What the analyst sees</th>
+                    <th scope="col">Route</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">AR-104 · invoice</th>
+                    <td>$8,400 outstanding, 32 days past due</td>
+                    <td>Look for cash received</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">RC-219 · receipt</th>
+                    <td>$8,400 received with a matching reference</td>
+                    <td>Verify the match</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Posting review</th>
+                    <td>Receipt is unapplied in this example</td>
+                    <td>Route to cash application</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="insight">
+              <h3>What I would tell the reviewer</h3>
+              <p>The balance merits attention. The evidence points first to a posting review. Confirm the match before contacting the customer or closing the exception.</p>
+            </div>
+          </section>
+          <section class="chapter" id="software">
+            <h2>Three ways to inspect the work</h2>
+            <div class="reading-links">
+              <a class="destination" href="../atlas-demo/">
+                <strong>ATLAS reporting software</strong>
+                <span>Switch between the U.S. and Canada, explore Performance and Receivables, or follow an exception into the Resolution Desk.</span>
+              </a>
+              <a class="destination" href="../kpi-workbench/">
+                <strong>Canada Payment KPI Workbench</strong>
+                <span>Explore 1,680 synthetic active payment records or load a local CSV. Change the timing threshold, compare mean, median and P90, assign a follow-up and export the queue.</span>
+              </a>
+              <a class="destination" href="../atlas-case-study/">
+                <strong>ATLAS Public Lab</strong>
+                <span>Inspect the additional reconciliation, controls and PayPath workspaces in the public reconstruction.</span>
+              </a>
+            </div>
+            <p class="fine">The public software uses synthetic records and illustrative rules. The 17,900+ figure above describes the scale of my internship reporting work.</p>
+          </section>
+          <section class="chapter" id="outcome">
+            <h2>What the prototype changed about my work</h2>
+            <p>I could bring a finding, the records behind it and a proposed next step into the same conversation. Showing the prototype to stakeholders also made the handoff tangible: a reviewer needed to know which definition was used, what remained unresolved and who owned the next action.</p>
+            <p>That experience also changed how I read an acquisition case. If cash conversion looks weak, how much is a collection problem, and how much reflects the timing of billing or posting? That is the kind of distinction I want to bring to diligence.</p>
+          </section>
+          <section class="chapter" id="ap-design">
+            <h2>Related design work: accounts payable reconciliation</h2>
+            <p>In a separate technical exercise for Nimble, I designed a local workflow to match invoice evidence against purchase orders and contracts. I proposed measuring field accuracy and incorrect approvals separately, holding ambiguous matches for review and preserving the supporting document for each decision.</p>
+            <p>The proposal drew on the deterministic reconciliation and validation I had built for ATLAS. Local model and OCR benchmarking were next steps in the design.</p>
+          </section>
+        </div>
+      </div>
+      <div class="wrap ending">
+        <div>
+          <p class="eyebrow">Related work</p>
+          <h2>SweetRise acquisition diligence</h2>
+          <p>How I tested revenue, cost and pricing assumptions for ownership at Amish Country Farms.</p>
+        </div>
+        <a class="button" href="../sweetrise/">Read the SweetRise case</a>
+      </div>
+    </main>
+    <footer id="contact" class="sitefoot">
+      <div class="wrap footgrid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch.</h2>
+          <a class="emailbig" href="mailto:azaghlou@depaul.edu">azaghlou@depaul.edu</a>
+        </div>
+        <div class="footlinks">
+          <a href="https://www.linkedin.com/in/alexander-zaghloul/">LinkedIn</a>
+          <a href="https://github.com/alexanderzaghloul/portfolio">GitHub</a>
+          <a href="../assets/Alexander_Zaghloul_Resume.pdf">Résumé (PDF)</a>
+        </div>
+      </div>
+      <div class="wrap colophon">
+        <span>Alexander Zaghloul</span>
+        <span>Chicago, Illinois</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>

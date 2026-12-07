@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#173d33">
+    <title>Project AETHER tactile robotics | Alexander Zaghloul</title>
+    <meta name="description" content="Alexander Zaghloul’s AI-assisted tactile replay prototype and proposed nonclinical bench evaluation for healthcare robotics.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Project AETHER tactile robotics | Alexander Zaghloul">
+    <meta property="og:description" content="Alexander Zaghloul’s AI-assisted tactile replay prototype and proposed nonclinical bench evaluation for healthcare robotics.">
+    <meta property="og:image" content="https://alexanderzaghloul.github.io/portfolio/assets/alexander-zaghloul-1020.webp">
+    <meta property="og:image:alt" content="Portrait of Alexander Zaghloul">
+    <meta property="og:url" content="https://alexanderzaghloul.github.io/portfolio/aether/">
+    <link rel="canonical" href="https://alexanderzaghloul.github.io/portfolio/aether/">
+    <link rel="icon" href="../assets/az-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../folio.css">
+    <script defer src="../folio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="hairline"></div>
+    <header class="mast">
+      <div class="wrap navrow">
+        <a class="identity" href="../" aria-label="Alexander Zaghloul, home">
+          <span class="monogram" aria-hidden="true">az</span>
+          <span>Alexander Zaghloul</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="../#flagship">Work</a>
+          <a href="../healthcare/">Healthcare</a>
+          <a href="../#systems">Projects</a>
+          <a href="../#profile">Experience</a>
+          <a class="nav-contact" href="../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="case-hero">
+        <div class="wrap">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="../#flagship">Selected work</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Healthcare robotics</span>
+          </nav>
+          <div class="case-intro">
+            <div>
+              <p class="eyebrow">Healthcare robotics</p>
+              <h1>Project AETHER</h1>
+              <p class="deck">Seeing a robotic fingertip touch a fragile object tells an operator that contact occurred. I wanted to explore what the operator might feel as that contact changes. I built an AI-assisted tactile replay sandbox to make the idea testable on screen.</p>
+              <div class="actions">
+                <a class="button" href="demo.html">Launch tactile replay</a>
+                <a class="textlink" href="#evaluation">Read the bench proposal</a>
+              </div>
+            </div>
+            <dl class="facts">
+              <div>
+                <dt>Deliverable</dt>
+                <dd>Working browser simulation</dd>
+              </div>
+              <div>
+                <dt>Inputs</dt>
+                <dd>3 synthetic contact scenarios</dd>
+              </div>
+              <div>
+                <dt>Replay</dt>
+                <dd>101 samples across 10 seconds</dd>
+              </div>
+              <div>
+                <dt>Output</dt>
+                <dd>Illustrative 32-pixel array</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="wrap reading">
+        <aside>
+          <nav class="rail" aria-label="On this page">
+            <p class="eyebrow">On this page</p>
+            <a class="" href="#prototype">What works today</a>
+            <a class="" href="#reading">Reading the trace</a>
+            <a class="" href="#evaluation">Proposed bench study</a>
+            <a class="" href="#diligence">A medtech diligence question</a>
+          </nav>
+        </aside>
+        <div class="casebody">
+          <section class="chapter" id="prototype">
+            <h2>From a touch signal to a feedback cue</h2>
+            <p>I developed AETHER as an independent concept for a Fluid Reality / Minerva Humanoids internship pitch. The original question was whether tactile recordings could make delicate robotic manipulation easier for an operator to interpret. The browser demo lets a reader inspect the signal before making any claims about hardware performance.</p>
+            <div class="datatable">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Scenario</th>
+                    <th scope="col">What to watch</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Gentle grasp</th>
+                    <td>The sensor signal rises and settles. Compare the input trace with the rendered command.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Excess contact pressure</th>
+                    <td>A stronger second rise can push the output into the chosen cap. The clipped-sample count shows the lost detail.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Contact loss / release</th>
+                    <td>The signal falls after contact. Scrub through the change to see when the visual cue recedes.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The display sends one normalized command to all 32 cells of the on-screen array. Gain changes how strongly the trace is rendered. The cap limits the simulated output. The operator remains responsible for the physical task in the proposed design.</p>
+          </section>
+          <section class="chapter" id="reading">
+            <h2>Try one comparison</h2>
+            <ol class="method">
+              <li>
+                <h3>Choose excess contact pressure</h3>
+                <p>Play the trace once, then move the replay slider through the second rise. Compare the recorded input with the bounded command at the same point in time.</p>
+              </li>
+              <li>
+                <h3>Lower the command cap</h3>
+                <p>The underlying sensor trace stays fixed while the output plateaus sooner. Compare the clipped-sample count before and after the change.</p>
+              </li>
+              <li>
+                <h3>Ask what the operator loses</h3>
+                <p>A wider visible separation between the two traces shows where stronger contact would produce the same rendered output. Whether a person could recognize that change through real hardware is a separate experiment.</p>
+              </li>
+            </ol>
+            <a class="button" href="demo.html">Open the original replay sandbox</a>
+          </section>
+          <section class="chapter" id="evaluation">
+            <h2>The proposed 16-week bench study</h2>
+            <p>My pitch proposed a Python toolkit for replaying approved tactile recordings alongside an electroosmotic haptic array. Bench integration was a later milestone requiring engineering access and calibration. The completed artifact is the browser simulation.</p>
+            <div class="datatable">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Proposed stage</th>
+                    <th scope="col">Work and evidence</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Weeks 1–3</th>
+                    <td>Establish available signals, engineering limits and a baseline mapping.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Weeks 4–7</th>
+                    <td>Implement repeatable renderings and synthetic test fixtures.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Weeks 8–12</th>
+                    <td>If hardware is available, compare feedback strategies using soft objects or mock vials on an approved nonclinical bench.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Weeks 13–16</th>
+                    <td>Evaluate latency, repeatability, clipping and event recognition. Document the mappings and results.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="fine">The public replay uses synthetic traces and arbitrary normalized units. It has no connection to a robot or patient. Hardware performance and clinical efficacy remain untested.</p>
+          </section>
+          <section class="chapter" id="diligence">
+            <h2>Which milestone would change the investment case?</h2>
+            <p>I would distinguish software feasibility from hardware integration and from evidence of utility. A repeatable replay can establish that a mapping is inspectable. A bench test adds evidence about response and timing. An operator study would ask whether people can reliably distinguish events. For an investor, each answers a different question about the next use of capital.</p>
+          </section>
+        </div>
+      </div>
+      <div class="wrap ending">
+        <div>
+          <p class="eyebrow">Related work</p>
+          <h2>Healthcare data analytics</h2>
+          <p>How I handled another measurement question using two reporting streams at Ivy League Kids.</p>
+        </div>
+        <a class="button" href="../healthcare-analytics/">Read the analytics case</a>
+      </div>
+    </main>
+    <footer id="contact" class="sitefoot">
+      <div class="wrap footgrid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch.</h2>
+          <a class="emailbig" href="mailto:azaghlou@depaul.edu">azaghlou@depaul.edu</a>
+        </div>
+        <div class="footlinks">
+          <a href="https://www.linkedin.com/in/alexander-zaghloul/">LinkedIn</a>
+          <a href="https://github.com/alexanderzaghloul/portfolio">GitHub</a>
+          <a href="../assets/Alexander_Zaghloul_Resume.pdf">Résumé (PDF)</a>
+        </div>
+      </div>
+      <div class="wrap colophon">
+        <span>Alexander Zaghloul</span>
+        <span>Chicago, Illinois</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>

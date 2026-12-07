@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#173d33">
+    <title>Ivy League Kids healthcare analytics | Alexander Zaghloul</title>
+    <meta name="description" content="Alexander Zaghloul’s K–8 healthcare data internship and a synthetic interactive illustration of observation coverage.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ivy League Kids healthcare analytics | Alexander Zaghloul">
+    <meta property="og:description" content="Alexander Zaghloul’s K–8 healthcare data internship and a synthetic interactive illustration of observation coverage.">
+    <meta property="og:image" content="https://alexanderzaghloul.github.io/portfolio/assets/alexander-zaghloul-1020.webp">
+    <meta property="og:image:alt" content="Portrait of Alexander Zaghloul">
+    <meta property="og:url" content="https://alexanderzaghloul.github.io/portfolio/healthcare-analytics/">
+    <link rel="canonical" href="https://alexanderzaghloul.github.io/portfolio/healthcare-analytics/">
+    <link rel="icon" href="../assets/az-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../folio.css">
+    <script defer src="../folio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="hairline"></div>
+    <header class="mast">
+      <div class="wrap navrow">
+        <a class="identity" href="../" aria-label="Alexander Zaghloul, home">
+          <span class="monogram" aria-hidden="true">az</span>
+          <span>Alexander Zaghloul</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="../#flagship">Work</a>
+          <a href="../healthcare/">Healthcare</a>
+          <a href="../#systems">Projects</a>
+          <a href="../#profile">Experience</a>
+          <a class="nav-contact" href="../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <div class="case-hero">
+        <div class="wrap">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="../#flagship">Selected work</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Ivy League Kids</span>
+          </nav>
+          <div class="case-intro">
+            <div>
+              <p class="eyebrow">Ivy League Kids</p>
+              <h1>Healthcare data analytics</h1>
+              <p class="deck">During my healthcare data analytics and research internship, I worked with medication observations and behavioral records for K–8 students with disabilities. The challenge was making two reporting streams comparable across the hours of a school day.</p>
+              <div class="actions">
+                <a class="button" href="#example">Explore an example</a>
+                <a class="textlink" href="#approach">Read my approach</a>
+              </div>
+            </div>
+            <dl class="facts">
+              <div>
+                <dt>Role</dt>
+                <dd>Healthcare Data Analytics &amp; Research Intern</dd>
+              </div>
+              <div>
+                <dt>Period</dt>
+                <dd>August – December 2024</dd>
+              </div>
+              <div>
+                <dt>Scope</dt>
+                <dd>2 K–8 reporting streams</dd>
+              </div>
+              <div>
+                <dt>Deliverable</dt>
+                <dd>Research summaries for program staff</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <div class="wrap reading">
+        <aside>
+          <nav class="rail" aria-label="On this page">
+            <p class="eyebrow">On this page</p>
+            <a class="" href="#approach">The internship work</a>
+            <a class="" href="#example">Documentation example</a>
+            <a class="" href="#handoff">What staff needed</a>
+            <a class="" href="#application">Why it matters in diligence</a>
+          </nav>
+        </aside>
+        <div class="casebody">
+          <section class="chapter" id="approach">
+            <h2>Align the records before interpreting a change</h2>
+            <p>I standardized medication-observation and behavioral datasets, then analyzed medication timing, dosage records and behavioral trends hour by hour. Staff observed students in different situations during the day. A time stamp offered a way to organize the information, while staff knowledge gave the observed changes context.</p>
+            <div class="datatable">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Source</th>
+                    <th scope="col">How I used it</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Medication observations</th>
+                    <td>Organized recorded timing and dosage information for comparison across observation periods.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Behavioral observations</th>
+                    <td>Reviewed changes across the day and summarized the patterns alongside the medication-observation record.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>The resulting research summaries supported program evaluation and individualized support planning. The internship involved observational analysis and communication with program staff.</p>
+          </section>
+          <section class="chapter" id="example">
+            <h2>A count needs a denominator</h2>
+            <p>I built this small example for the portfolio to illustrate a problem with time-based observations. If one shift has more opportunities to record information, comparing raw counts alone can reverse the apparent ranking.</p>
+            <div class="coverage-box">
+              <div>
+                <p class="eyebrow">Synthetic reporting example</p>
+                <h3>Which shift has better coverage?</h3>
+                <p>Suppose 18 of 24 scheduled morning windows have both records, compared with 8 of 10 afternoon windows. Switch the measure to see what each comparison answers.</p>
+              </div>
+              <div class="filters" role="group" aria-label="Measure for documentation example">
+                <button type="button" data-measure="counts" aria-pressed="true">Matched windows</button>
+                <button type="button" data-measure="share" aria-pressed="false">Coverage rate</button>
+              </div>
+              <div class="coverage-read" aria-live="polite">
+                <div class="coverage-row">
+                  <span>Morning</span>
+                  <i aria-hidden="true">
+                    <b id="morning-bar" style="width:75%"></b>
+                  </i>
+                  <strong id="morning-amount">18 of 24</strong>
+                </div>
+                <div class="coverage-row">
+                  <span>Afternoon</span>
+                  <i aria-hidden="true">
+                    <b id="afternoon-bar" style="width:33.33%"></b>
+                  </i>
+                  <strong id="afternoon-amount">8 of 10</strong>
+                </div>
+                <p id="coverage-caption">More matched windows were available in the morning. The bars use the same 24-window scale.</p>
+              </div>
+            </div>
+            <p class="fine">All counts in the example are invented. They illustrate documentation coverage and contain no student records, medication names, dosage amounts or clinical outcomes.</p>
+          </section>
+          <section class="chapter" id="handoff">
+            <h2>A useful summary leaves room for uncertainty</h2>
+            <p>In my summaries, the purpose was to help staff evaluate a pattern and decide what warranted closer review. A medication entry followed by a behavioral observation establishes an order in time. It leaves open what else was happening that day, how consistently observations were recorded and what staff saw that the spreadsheet could not capture.</p>
+          </section>
+          <section class="chapter" id="application">
+            <h2>How this shapes my healthcare investing questions</h2>
+            <p>When a healthcare business reports an improvement, I want to know who entered the measure, which cases made it into the denominator and what changed in the reporting process. Two sites can look different because one documents more consistently. That is a question I would ask before treating an operating metric as evidence in a valuation.</p>
+          </section>
+        </div>
+      </div>
+      <div class="wrap ending">
+        <div>
+          <p class="eyebrow">Related work</p>
+          <h2>Healthcare services investing</h2>
+          <p>An independent look at practice growth, cash conversion and investment requirements.</p>
+        </div>
+        <a class="button" href="../healthcare-investing/">Read the investment brief</a>
+      </div>
+    </main>
+    <footer id="contact" class="sitefoot">
+      <div class="wrap footgrid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch.</h2>
+          <a class="emailbig" href="mailto:azaghlou@depaul.edu">azaghlou@depaul.edu</a>
+        </div>
+        <div class="footlinks">
+          <a href="https://www.linkedin.com/in/alexander-zaghloul/">LinkedIn</a>
+          <a href="https://github.com/alexanderzaghloul/portfolio">GitHub</a>
+          <a href="../assets/Alexander_Zaghloul_Resume.pdf">Résumé (PDF)</a>
+        </div>
+      </div>
+      <div class="wrap colophon">
+        <span>Alexander Zaghloul</span>
+        <span>Chicago, Illinois</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>

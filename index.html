@@ -1,20 +1,630 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Alexander Zaghloul builds decision systems across finance, data, privacy, and interactive software. Open the live work.">
-<meta name="theme-color" content="#3047ff"><title>Alexander Zaghloul — Systems, not slides</title><link rel="stylesheet" href="styles.css">
-</head><body>
-<div class="cursor-glow" aria-hidden="true"></div>
-<header class="chrome"><a class="wordmark" href="#top"><span>AZ</span><b>Alexander Zaghloul</b><small>Decision systems / Chicago</small></a><nav><a href="#flagship">Flagship</a><a href="#systems">Systems</a><a href="#profile">Profile</a></nav><button class="flight-trigger" id="flightTrigger"><i></i> 60-second recruiter flight</button></header>
-<main id="top">
-<section class="hero"><div class="hero-grid"></div><div class="hero-copy"><p class="signal"><i></i> Available for Summer 2027</p><h1>I don’t make<br><em>portfolio pieces.</em><br>I build systems.</h1><p class="lede">Finance operations, M&amp;A models, privacy infrastructure, and playable worlds—built to turn ambiguity into something people can inspect, test, and use.</p><div class="hero-actions"><a class="cta acid" href="#flagship">Enter the work <span>↓</span></a><a class="cta outline" href="assets/Alexander_Zaghloul_Resume.pdf?v=01145d742a09426d6a51d187dd363c54f09fd3a8" target="_blank">Open résumé <span>↗</span></a></div><div class="proof-strip"><span><b>19</b> live systems</span><span><b>05</b> disciplines connected</span><span><b>01</b> point of view</span></div></div>
-<div class="evidence-console"><div class="console-head"><span>LIVE EVIDENCE GRAPH</span><span id="clock">00:00:00 UTC</span></div><div class="graph-wrap"><svg class="graph-lines" viewBox="0 0 680 620" preserveAspectRatio="none"><path d="M340 300L112 128M340 300L566 119M340 300L590 344M340 300L470 526M340 300L160 513M340 300L79 329"/><circle cx="340" cy="300" r="170"/><circle cx="340" cy="300" r="245"/></svg><button class="graph-node center active" data-node="atlas"><span>01</span><b>ATLAS</b><small>FIN OPS</small></button><button class="graph-node n-atlas" data-node="atlas"><span>01</span><b>ATLAS</b></button><button class="graph-node n-deal" data-node="deallens"><span>02</span><b>DealLens</b></button><button class="graph-node n-proof" data-node="proofline"><span>03</span><b>Proofline</b></button><button class="graph-node n-game" data-node="afterlight"><span>04</span><b>AFTERLIGHT</b></button><button class="graph-node n-gem" data-node="gematrix"><span>05</span><b>Gematrix</b></button><button class="graph-node n-data" data-node="databearer"><span>06</span><b>DataBearer</b></button></div><div class="console-dossier"><div><span id="dossierNo">SYS/01</span><b id="dossierTitle">ATLAS</b></div><p id="dossierCopy">A finance operations workspace connecting source evidence, KPIs, exceptions, ownership, and resolution.</p><a id="dossierLink" href="atlas-case-study/">Launch live system ↗</a></div></div></section>
-<div class="ticker"><div>FINANCE OPERATIONS × PRODUCT ENGINEERING × DATA GOVERNANCE × INTERACTIVE SOFTWARE × DECISION DESIGN ×&nbsp;</div><div>FINANCE OPERATIONS × PRODUCT ENGINEERING × DATA GOVERNANCE × INTERACTIVE SOFTWARE × DECISION DESIGN ×&nbsp;</div></div>
-<section class="thesis"><p class="index">00 / OPERATING THESIS</p><blockquote>“A dashboard should not merely report what happened. It should make the next responsible decision easier.”</blockquote><div><p>My background in philosophy changes how I build: define the claim, expose the assumption, preserve the evidence, and make uncertainty visible.</p><p>My work in finance and data makes that thinking operational.</p></div></section>
-<section id="flagship" class="flagship"><div class="section-intro"><p class="index">01 / FLAGSHIP SYSTEM</p><h2>ATLAS turns a report<br>into an operating loop.</h2><p>Built from a real finance-operations problem: fragmented sources, mismatched definitions, slow follow-up, and no shared route from a finding to evidence-backed action.</p></div><div class="atlas-stage"><aside class="atlas-rail"><div class="atlas-brand"><i>A</i><span><b>ATLAS</b><small>PUBLIC LAB</small></span></div><button class="active" data-atlas="overview"><span>01</span>Overview</button><button data-atlas="performance"><span>02</span>Performance</button><button data-atlas="receivables"><span>03</span>Receivables</button><button data-atlas="resolutions"><span>04</span>Resolution desk</button><button data-atlas="paypath"><span>05</span>PayPath</button><small>SYNTHETIC PUBLIC DATA<br>LOCAL BROWSER DEMO</small></aside><div class="atlas-main"><div class="atlas-top"><span>ATLAS / <b id="atlasCrumb">OVERVIEW</b></span><div><button id="countryUS" class="active">US</button><button id="countryCA">CA</button><a href="atlas-case-study/">Open full system ↗</a></div></div><div id="atlasPreview" class="atlas-preview"></div></div></div><div class="flagship-foot"><p><b>Public boundary</b> The live reconstruction mirrors the workflow and product logic with synthetic records. No customer data, employer credentials, confidential screens, or proprietary source files are published.</p><div><a href="atlas-case-study/">Launch ATLAS ↗</a><a href="kpi-workbench/">Open KPI Workbench ↗</a></div></div></section>
-<section id="systems" class="systems"><div class="section-intro compact"><p class="index">02 / LIVE SYSTEMS</p><h2>Open the evidence.</h2><p>Nothing below is a screenshot. Each artifact opens as a working model, tool, experiment, or game. Hypothetical and synthetic inputs are labeled inside the work.</p></div><div class="system-controls"><div class="filter-row"><button class="active" data-filter="all">All systems</button><button data-filter="finance">Finance</button><button data-filter="data">Data & privacy</button><button data-filter="games">Games</button><button data-filter="lab">Experiments</button></div><span id="systemCount">19 live artifacts</span></div><div class="artifact-wall" id="artifactWall"></div></section>
-<section class="new-lab"><div class="lab-copy"><p class="index">03 / NEW WORK</p><h2>Three tools built for the questions behind the interview.</h2><p>Not mockups. Each one is a functional, deterministic decision tool with synthetic inputs, clear assumptions, and an audit-friendly output.</p></div><div class="lab-rail"><a href="covenant-pulse/"><span>Credit risk / live model</span><b>Covenant//Pulse</b><p>Stress leverage, rates, EBITDA, and headroom before a covenant breaks.</p><i>Launch ↗</i></a><a href="proofline/"><span>Data controls / live system</span><b>Proofline</b><p>Trace a KPI from source row through transformation, exception, and owner.</p><i>Launch ↗</i></a><a href="memo-zero/"><span>Investment judgment / live tool</span><b>Memo//Zero</b><p>Build an evidence-weighted investment memo that refuses false certainty.</p><i>Launch ↗</i></a></div></section>
-<section id="profile" class="profile"><div class="portrait-type"><span>AZ</span><i>PHILOSOPHY<br>FINANCE<br>DATA</i></div><div class="profile-copy"><p class="index">04 / BUILDER PROFILE</p><h2>Questions first.<br>Systems second.<br>Evidence always.</h2><p>I’m a DePaul University student studying Philosophy with minors in Finance and Data Analytics. That combination is deliberate: philosophy trained me to challenge assumptions; finance and data taught me to measure consequences; software lets me turn both into something useful.</p><div class="profile-links"><a class="cta dark" href="assets/Alexander_Zaghloul_Resume.pdf?v=01145d742a09426d6a51d187dd363c54f09fd3a8" target="_blank">Résumé ↗</a><a href="https://github.com/alexanderzaghloul" target="_blank">GitHub ↗</a><a href="https://linkedin.com/in/alexander-zaghloul" target="_blank">LinkedIn ↗</a></div></div><div class="toolkit"><span>WORKING TOOLKIT</span><ul><li><b>Financial systems</b><small>KPI design · reconciliation · M&amp;A · controls</small></li><li><b>Product engineering</b><small>JavaScript · Python · HTML/CSS · SQL · APIs · Git</small></li><li><b>Decision design</b><small>data storytelling · responsible AI · interaction systems</small></li></ul></div></section>
-<section class="contact"><p class="index">05 / START A CONVERSATION</p><h2>Bring me the question<br>that does not fit neatly<br>in a spreadsheet.</h2><a href="mailto:azaghlou@depaul.edu"><span>azaghlou@depaul.edu</span><b>Write to me ↗</b></a></section></main>
-<footer><span>© 2026 Alexander Zaghloul</span><span>Designed and built from scratch in Chicago</span><a href="#top">Return to system start ↑</a></footer>
-<dialog id="flight"><div class="flight-head"><span>RECRUITER FLIGHT / 60 SEC</span><button id="flightClose">×</button></div><div class="flight-progress"><i id="flightProgress"></i></div><div class="flight-body"><span id="flightIndex">01 / 04</span><h2 id="flightTitle"></h2><p id="flightCopy"></p><div class="flight-actions"><a id="flightOpen" href="atlas-case-study/">Open this system ↗</a><button id="flightNext">Next evidence →</button></div></div></dialog><script src="portfolio.js"></script></body></html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#173d33">
+    <title>Alexander Zaghloul | Finance, acquisitions &amp; analytics</title>
+    <meta name="description" content="Alexander Zaghloul’s work in acquisition diligence, finance operations and analytics, including ATLAS at AXA Partners, the SweetRise acquisition case and DataBearer.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alexander Zaghloul | Finance, acquisitions &amp; analytics">
+    <meta property="og:description" content="Alexander Zaghloul’s work in acquisition diligence, finance operations and analytics, including ATLAS at AXA Partners, the SweetRise acquisition case and DataBearer.">
+    <meta property="og:image" content="https://alexanderzaghloul.github.io/portfolio/assets/alexander-zaghloul-1020.webp">
+    <meta property="og:image:alt" content="Portrait of Alexander Zaghloul">
+    <meta property="og:url" content="https://alexanderzaghloul.github.io/portfolio/">
+    <link rel="canonical" href="https://alexanderzaghloul.github.io/portfolio/">
+    <link rel="icon" href="./assets/az-icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./folio.css">
+    <script defer src="./folio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="hairline"></div>
+    <header class="mast">
+      <div class="wrap navrow">
+        <a class="identity" href="./" aria-label="Alexander Zaghloul, home">
+          <span class="monogram" aria-hidden="true">az</span>
+          <span>Alexander Zaghloul</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="./#flagship">Work</a>
+          <a href="./healthcare/">Healthcare</a>
+          <a href="./#systems">Projects</a>
+          <a href="./#profile">Experience</a>
+          <a class="nav-contact" href="./#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap herogrid">
+          <div class="hero-copy">
+            <p class="eyebrow">Investment banking  /  Finance &amp; analytics</p>
+            <h1>Alexander<br>
+              <em>Zaghloul</em>
+            </h1>
+            <p class="hero-lede">At AXA Partners, I built software to trace payment exceptions. At Amish Country Farms, I helped ownership test the numbers behind an acquisition. That work drew me to investment banking.</p>
+            <div class="actions">
+              <a class="button" href="#flagship">Explore my work</a>
+              <a class="textlink" href="assets/Alexander_Zaghloul_Resume.pdf">View résumé (PDF)</a>
+            </div>
+          </div>
+          <figure class="portrait">
+            <img src="./assets/alexander-zaghloul-1020.webp" srcset="./assets/alexander-zaghloul-540.webp 540w, ./assets/alexander-zaghloul-1020.webp 1020w" sizes="(max-width: 670px) 94vw, (max-width: 950px) 40vw, 420px" width="1020" height="1071" alt="Alexander Zaghloul in a dark suit" fetchpriority="high">
+            <figcaption>
+              <span>DePaul University</span>
+              <span>Chicago, Illinois</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <dl class="wrap statline">
+        <div>
+          <dt>monthly records analyzed at AXA</dt>
+          <dd>17,900+</dd>
+        </div>
+        <div>
+          <dt>SweetRise diligence workstreams</dt>
+          <dd>3</dd>
+        </div>
+        <div>
+          <dt>gain in reporting efficiency at Amish Country Farms</dt>
+          <dd>80%</dd>
+        </div>
+        <div>
+          <dt>acquisition scenarios in DealLens</dt>
+          <dd>25</dd>
+        </div>
+      </dl>
+      <section id="flagship" class="section selected">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Case studies</p>
+              <h2>Selected work</h2>
+            </div>
+          </div>
+          <article class="atlas-feature">
+            <div class="atlas-text">
+              <p class="eyebrow">AXA Partners  /  Finance operations</p>
+              <h3>ATLAS</h3>
+              <p class="feature-sub">From a monthly KPI to the account behind it.</p>
+              <p>I built a JavaScript reporting workflow for four finance processes across the U.S. and Canada. An analyst can inspect a missed target, recover the underlying records and take the issue to the Resolution Desk.</p>
+              <div class="actions">
+                <a class="button light" href="atlas-demo/">Launch ATLAS demo</a>
+                <a class="textlink on-dark" href="atlas/">Read the case study</a>
+                <a class="textlink on-dark" href="kpi-workbench/">KPI Workbench</a>
+              </div>
+            </div>
+            <div class="specimen">
+              <div class="spec-head">
+                <strong>Account review</strong>
+                <span>Synthetic example</span>
+              </div>
+              <div class="switcher" role="group" aria-label="Account review example">
+                <button type="button" data-account="receivables" aria-pressed="true">Receivables</button>
+                <button type="button" data-account="provider" aria-pressed="false">Payments</button>
+              </div>
+              <div id="account-example" aria-live="polite">
+                <p class="spec-title">An invoice is 32 days past due.</p>
+                <dl class="specrows">
+                  <div>
+                    <dt>Invoice</dt>
+                    <dd>AR-104</dd>
+                  </div>
+                  <div>
+                    <dt>Remittance</dt>
+                    <dd>Received, unmatched</dd>
+                  </div>
+                  <div>
+                    <dt>Next action</dt>
+                    <dd>Reconcile cash posting</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+          <div class="duo">
+            <article class="feature-card sweet-card">
+              <p class="eyebrow">Amish Country Farms  /  Acquisitions</p>
+              <h3>SweetRise</h3>
+              <p>How much volume could the buyer lose after a price increase and still protect its margin? I built pricing and cost scenarios and brought the implications for the buyer directly to ownership.</p>
+              <div class="card-key">
+                <span>Revenue</span>
+                <span>Cost</span>
+                <span>Pricing</span>
+              </div>
+              <a class="textlink" href="sweetrise/">Read the diligence case</a>
+            </article>
+            <article class="feature-card data-card">
+              <p class="eyebrow">Founder project  /  Data governance</p>
+              <h3>DataBearer</h3>
+              <p>I wanted a statement for personal data as legible as a financial statement. I built a prototype for exploring who holds data, what permissions exist and what changes when consent is withdrawn.</p>
+              <div class="card-key">
+                <span>Exposure</span>
+                <span>Consent</span>
+                <span>Value</span>
+              </div>
+              <div class="actions">
+                <a class="textlink" href="databearer/">Open the prototype</a>
+                <a class="textlink" href="databearer-case/">Product story</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="health" class="health-band">
+        <div class="wrap health-split">
+          <div>
+            <p class="eyebrow">Sector focus</p>
+            <h2>Healthcare</h2>
+            <p>Three perspectives on the field I want to work in: observing care, designing a robotics experiment and evaluating the economics of a healthcare business.</p>
+            <a class="textlink" href="healthcare/">Explore healthcare work</a>
+          </div>
+          <div class="health-links">
+            <a class="health-link" href="aether/">
+              <span class="health-kind">Robotics prototype</span>
+              <strong>Project AETHER</strong>
+              <span>Replay a synthetic fingertip signal and compare it with the feedback an operator would receive.</span>
+            </a>
+            <a class="health-link" href="healthcare-analytics/">
+              <span class="health-kind">Internship case</span>
+              <strong>Ivy League Kids</strong>
+              <span>Two K–8 reporting streams, hourly observations and a question about what a dataset can actually support.</span>
+            </a>
+            <a class="health-link" href="healthcare-investing/">
+              <span class="health-kind">Independent transaction research</span>
+              <strong>Shared Practices Group</strong>
+              <span>How I would evaluate a minority investment in a network of dental practices.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="experience section" id="profile">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Background</p>
+              <h2>Experience &amp; education</h2>
+            </div>
+            <a class="textlink" href="assets/Alexander_Zaghloul_Resume.pdf">Download résumé (PDF)</a>
+          </div>
+          <div class="biogrid">
+            <div>
+              <ul class="timeline">
+                <li>
+                  <p class="date">Summer 2027 · Incoming</p>
+                  <div>
+                    <h3>IBM</h3>
+                    <p class="role">Intern Finance Specialist, Finance Transformation</p>
+                    <p>Accepted an offer to join IBM’s Finance Transformation team in summer 2027.</p>
+                  </div>
+                </li>
+                <li>
+                  <p class="date">Aug – Nov 2026</p>
+                  <div>
+                    <h3>AXA Partners</h3>
+                    <p class="role">Finance Intern</p>
+                    <p>Produced provider payment, client invoicing, collections and cash posting reports for the U.S. and Canada. Used PeopleSoft and operational records to explain AR aging, remittances and payment fallout to finance and receivables leadership.</p>
+                  </div>
+                </li>
+                <li>
+                  <p class="date">Jun – Jul 2026</p>
+                  <div>
+                    <h3>Joe Holberg for Chicago</h3>
+                    <p class="role">Campaign Analytics Intern</p>
+                    <p>Organized campaign finance and voter datasets in Power BI for reporting and outreach. Kept the data current and helped integrate AI functionality into the campaign website.</p>
+                  </div>
+                </li>
+                <li>
+                  <p class="date">Jan 2024 – Jun 2026</p>
+                  <div>
+                    <h3>Amish Country Farms</h3>
+                    <p class="role">Finance &amp; Strategy Intern · Part time</p>
+                    <p>Supported SweetRise acquisition diligence, researched market opportunities and pricing, and built a finance tool that centralized revenue, cost and model inputs.</p>
+                  </div>
+                </li>
+                <li>
+                  <p class="date">Aug – Dec 2024</p>
+                  <div>
+                    <h3>Ivy League Kids</h3>
+                    <p class="role">Healthcare Data Analytics &amp; Research Intern</p>
+                    <p>Standardized two K–8 reporting streams for students with disabilities. Analyzed medication timing, dosage records and behavioral observations by hour, then summarized patterns for program evaluation and support planning.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <aside class="degree">
+              <p class="eyebrow">DePaul University</p>
+              <h3>Philosophy</h3>
+              <p>B.A. candidate with minors in Finance and Data Analytics. Expected May 2029. I’m particularly interested in healthcare M&amp;A and the operating data behind a valuation.</p>
+              <dl class="school-stats">
+                <div>
+                  <dt>Academic honors</dt>
+                  <dd>Dean’s List</dd>
+                </div>
+                <div>
+                  <dt>Dean’s Award for Scholastic Excellence</dt>
+                  <dd>Top 5%</dd>
+                </div>
+              </dl>
+              <p>DePaul Consulting Group · Inclusion in Finance</p>
+              <h4>Recognition</h4>
+              <p>Selected for the T. Howard Foundation Final Talent Pool in 2026.</p>
+              <h4>Analytical toolkit</h4>
+              <p>Financial modeling and valuation, Excel (Power Query, PivotTables, XLOOKUP), Bloomberg Terminal, Power BI, Python, JavaScript and SQL.</p>
+              <h4>Certifications</h4>
+              <p>Bloomberg Market Concepts, Finance Fundamentals, Spreadsheet Analysis, Advanced Python and Python for Data Analysis.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <section id="systems" class="section project-section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Project directory</p>
+              <h2>All projects</h2>
+            </div>
+            <a class="textlink" href="project-map.html">Explore the interactive project map</a>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="finance" aria-pressed="false">Finance</button>
+            <button type="button" data-filter="health" aria-pressed="false">Healthcare</button>
+            <button type="button" data-filter="data" aria-pressed="false">Data &amp; privacy</button>
+            <button type="button" data-filter="games" aria-pressed="false">Games</button>
+            <button type="button" data-filter="lab" aria-pressed="false">Experiments</button>
+          </div>
+          <p class="count" aria-live="polite" id="result-count">25 projects</p>
+          <ul class="project-list">
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Finance operations</span>
+                <h3>
+                  <a href="atlas-demo/">ATLAS</a>
+                </h3>
+              </div>
+              <p>Explore U.S. and Canadian KPIs, receivables and the Resolution Desk with synthetic records.</p>
+              <div class="pactions">
+                <a class="textlink" href="atlas-demo/" aria-label="Open ATLAS">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/atlas-demo" aria-label="View source for ATLAS">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Acquisition diligence</span>
+                <h3>
+                  <a href="sweetrise/">SweetRise</a>
+                </h3>
+              </div>
+              <p>Read the buyer-side case and test how price, cost and volume change the operating picture.</p>
+              <div class="pactions">
+                <a class="textlink" href="sweetrise/" aria-label="Open SweetRise">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/sweetrise" aria-label="View source for SweetRise">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Payments analytics</span>
+                <h3>
+                  <a href="kpi-workbench/">KPI Workbench</a>
+                </h3>
+              </div>
+              <p>Validate a local CSV, inspect payment turnaround, assign exceptions and export the results.</p>
+              <div class="pactions">
+                <a class="textlink" href="kpi-workbench/" aria-label="Open KPI Workbench">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/kpi-workbench" aria-label="View source for KPI Workbench">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">M&amp;A modeling</span>
+                <h3>
+                  <a href="deallens/">DealLens</a>
+                </h3>
+              </div>
+              <p>Change the purchase price and financing mix. Trace earnings per share through 25 sensitivity cases and find break-even synergies.</p>
+              <div class="pactions">
+                <a class="textlink" href="deallens/" aria-label="Open DealLens">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/deallens" aria-label="View source for DealLens">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Credit analysis</span>
+                <h3>
+                  <a href="covenant-pulse/">Covenant//Pulse</a>
+                </h3>
+              </div>
+              <p>Stress EBITDA, borrowing costs and debt against covenant thresholds in a 25-case grid.</p>
+              <div class="pactions">
+                <a class="textlink" href="covenant-pulse/" aria-label="Open Covenant//Pulse">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/covenant-pulse" aria-label="View source for Covenant//Pulse">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Financial controls</span>
+                <h3>
+                  <a href="proofline/">Proofline</a>
+                </h3>
+              </div>
+              <p>Trace a KPI from its source record through validation, calculation and follow-up.</p>
+              <div class="pactions">
+                <a class="textlink" href="proofline/" aria-label="Open Proofline">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/proofline" aria-label="View source for Proofline">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Investment research</span>
+                <h3>
+                  <a href="memo-zero/">Memo//Zero</a>
+                </h3>
+              </div>
+              <p>Build a memo around a thesis, its assumptions and the evidence that would change your mind.</p>
+              <div class="pactions">
+                <a class="textlink" href="memo-zero/" aria-label="Open Memo//Zero">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/memo-zero" aria-label="View source for Memo//Zero">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Consulting exercise</span>
+                <h3>
+                  <a href="operations-case/">Operations ROI case</a>
+                </h3>
+              </div>
+              <p>Translate pricing, throughput, downtime and quality assumptions into a management decision.</p>
+              <div class="pactions">
+                <a class="textlink" href="operations-case/" aria-label="Open Operations ROI case">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/operations-case" aria-label="View source for Operations ROI case">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="health">
+              <div>
+                <span class="project-type">Healthcare robotics</span>
+                <h3>
+                  <a href="aether/">Project AETHER</a>
+                </h3>
+              </div>
+              <p>Compare three synthetic grasp scenarios through an interactive tactile replay with a 32-cell fingertip display.</p>
+              <div class="pactions">
+                <a class="textlink" href="aether/" aria-label="Open Project AETHER">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/aether" aria-label="View source for Project AETHER">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="health">
+              <div>
+                <span class="project-type">Healthcare analytics</span>
+                <h3>
+                  <a href="healthcare-analytics/">Ivy League Kids</a>
+                </h3>
+              </div>
+              <p>Read the two-stream reporting case and compare matched counts with documentation coverage.</p>
+              <div class="pactions">
+                <a class="textlink" href="healthcare-analytics/" aria-label="Open Ivy League Kids">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/healthcare-analytics" aria-label="View source for Ivy League Kids">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="health">
+              <div>
+                <span class="project-type">Healthcare services investing</span>
+                <h3>
+                  <a href="healthcare-investing/">Shared Practices Group</a>
+                </h3>
+              </div>
+              <p>Read an independent minority-investment brief and a practice break-even sensitivity built from illustrative inputs.</p>
+              <div class="pactions">
+                <a class="textlink" href="healthcare-investing/" aria-label="Open Shared Practices Group">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/healthcare-investing" aria-label="View source for Shared Practices Group">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="finance">
+              <div>
+                <span class="project-type">Finance automation proposal</span>
+                <h3>
+                  <a href="atlas/#ap-design">AP reconciliation design</a>
+                </h3>
+              </div>
+              <p>Explore a proposed invoice-matching design and the checks I would require before automating approvals.</p>
+              <div class="pactions">
+                <a class="textlink" href="atlas/#ap-design" aria-label="Open AP reconciliation design">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/atlas" aria-label="View source for AP reconciliation design">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="data">
+              <div>
+                <span class="project-type">Privacy product</span>
+                <h3>
+                  <a href="databearer/">DataBearer</a>
+                </h3>
+              </div>
+              <p>Inspect a personal data statement, explore exposure and record a consent decision in the prototype.</p>
+              <div class="pactions">
+                <a class="textlink" href="databearer/" aria-label="Open DataBearer">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/databearer" aria-label="View source for DataBearer">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="data">
+              <div>
+                <span class="project-type">Governance prototype</span>
+                <h3>
+                  <a href="consent-ledger/">Consent Ledger</a>
+                </h3>
+              </div>
+              <p>Model a permission, record a change and test revocation in a local consent ledger.</p>
+              <div class="pactions">
+                <a class="textlink" href="consent-ledger/" aria-label="Open Consent Ledger">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/consent-ledger" aria-label="View source for Consent Ledger">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="data">
+              <div>
+                <span class="project-type">Inference simulator</span>
+                <h3>
+                  <a href="ghostprint/">Ghostprint</a>
+                </h3>
+              </div>
+              <p>See how everyday signals combine to produce an inferred digital identity.</p>
+              <div class="pactions">
+                <a class="textlink" href="ghostprint/" aria-label="Open Ghostprint">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/ghostprint" aria-label="View source for Ghostprint">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="data">
+              <div>
+                <span class="project-type">Explainable AI concept</span>
+                <h3>
+                  <a href="oracle-self/">Oracle Self</a>
+                </h3>
+              </div>
+              <p>Explore how weak inputs can produce an apparently confident algorithmic profile.</p>
+              <div class="pactions">
+                <a class="textlink" href="oracle-self/" aria-label="Open Oracle Self">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/oracle-self" aria-label="View source for Oracle Self">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="data">
+              <div>
+                <span class="project-type">Privacy controls</span>
+                <h3>
+                  <a href="capriva/">Capriva</a>
+                </h3>
+              </div>
+              <p>Inspect a modeled portfolio of counterparties, permissions and concentration risk.</p>
+              <div class="pactions">
+                <a class="textlink" href="capriva/" aria-label="Open Capriva">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/capriva" aria-label="View source for Capriva">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="data">
+              <div>
+                <span class="project-type">Valuation model</span>
+                <h3>
+                  <a href="valyne/">Valyne</a>
+                </h3>
+              </div>
+              <p>Vary the assumptions that determine a range of modeled personal-data values.</p>
+              <div class="pactions">
+                <a class="textlink" href="valyne/" aria-label="Open Valyne">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/valyne" aria-label="View source for Valyne">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="games">
+              <div>
+                <span class="project-type">Six-level puzzle game</span>
+                <h3>
+                  <a href="afterlight/dist/">AFTERLIGHT</a>
+                </h3>
+              </div>
+              <p>Record a route and replay your past movements to solve each level. JavaScript, Canvas and 16 gameplay tests.</p>
+              <div class="pactions">
+                <a class="textlink" href="afterlight/dist/" aria-label="Open AFTERLIGHT">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/afterlight" aria-label="View source for AFTERLIGHT">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="games">
+              <div>
+                <span class="project-type">Arcade survival game</span>
+                <h3>
+                  <a href="neon-void/">Neon Void</a>
+                </h3>
+              </div>
+              <p>Pilot a ship through an escalating browser game built around responsive controls.</p>
+              <div class="pactions">
+                <a class="textlink" href="neon-void/" aria-label="Open Neon Void">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/neon-void" aria-label="View source for Neon Void">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="lab">
+              <div>
+                <span class="project-type">Language &amp; visualization</span>
+                <h3>
+                  <a href="gematrix/">Gematrix</a>
+                </h3>
+              </div>
+              <p>Explore Hebrew and English gematria systems and compare how each treats a word.</p>
+              <div class="pactions">
+                <a class="textlink" href="gematrix/" aria-label="Open Gematrix">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/gematrix" aria-label="View source for Gematrix">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="lab">
+              <div>
+                <span class="project-type">Algorithmic accountability</span>
+                <h3>
+                  <a href="blackbox-ledger/">Blackbox Ledger</a>
+                </h3>
+              </div>
+              <p>Inspect the assumptions and costs hidden inside an automated decision.</p>
+              <div class="pactions">
+                <a class="textlink" href="blackbox-ledger/" aria-label="Open Blackbox Ledger">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/blackbox-ledger" aria-label="View source for Blackbox Ledger">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="lab">
+              <div>
+                <span class="project-type">Decision experiment</span>
+                <h3>
+                  <a href="counterfactual/">Counterfactual</a>
+                </h3>
+              </div>
+              <p>Change an input and compare alternative outcomes in the same decision system.</p>
+              <div class="pactions">
+                <a class="textlink" href="counterfactual/" aria-label="Open Counterfactual">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/counterfactual" aria-label="View source for Counterfactual">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="lab">
+              <div>
+                <span class="project-type">Analytics experiment</span>
+                <h3>
+                  <a href="signal-lab/">Signal Lab</a>
+                </h3>
+              </div>
+              <p>Explore how the apparent strength of a signal changes under different noise assumptions.</p>
+              <div class="pactions">
+                <a class="textlink" href="signal-lab/" aria-label="Open Signal Lab">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/portfolio/tree/main/signal-lab" aria-label="View source for Signal Lab">Code</a>
+              </div>
+            </li>
+            <li class="projrow" data-category="lab">
+              <div>
+                <span class="project-type">Interactive microsite</span>
+                <h3>
+                  <a href="https://alexanderzaghloul.github.io/dinner-invitation/">Dinner Invitation</a>
+                </h3>
+              </div>
+              <p>A small browser invitation that turns a personal question into a playful interaction.</p>
+              <div class="pactions">
+                <a class="textlink" href="https://alexanderzaghloul.github.io/dinner-invitation/" aria-label="Open Dinner Invitation">Open</a>
+                <a class="subtle" href="https://github.com/alexanderzaghloul/dinner-invitation" aria-label="View source for Dinner Invitation">Code</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer id="contact" class="sitefoot">
+      <div class="wrap footgrid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch.</h2>
+          <a class="emailbig" href="mailto:azaghlou@depaul.edu">azaghlou@depaul.edu</a>
+        </div>
+        <div class="footlinks">
+          <a href="https://www.linkedin.com/in/alexander-zaghloul/">LinkedIn</a>
+          <a href="https://github.com/alexanderzaghloul/portfolio">GitHub</a>
+          <a href="./assets/Alexander_Zaghloul_Resume.pdf">Résumé (PDF)</a>
+        </div>
+      </div>
+      <div class="wrap colophon">
+        <span>Alexander Zaghloul</span>
+        <span>Chicago, Illinois</span>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
