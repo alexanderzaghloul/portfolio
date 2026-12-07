@@ -1,32 +1,27 @@
-# Alexander Zaghloul — Systems, not slides
+# Alexander Zaghloul
 
-**[Open the GitHub-hosted portfolio →](https://alexanderzaghloul.github.io/portfolio/)**
+[Open my portfolio](https://alexanderzaghloul.github.io/portfolio/)
 
-I build decision systems across finance, data, privacy, and interactive software. This repository contains working models, dashboards, games, and experiments—not screenshots.
+I study Philosophy at DePaul University with minors in Finance and Data Analytics. My work spans finance operations at AXA Partners, acquisition diligence at Amish Country Farms and healthcare program analytics at Ivy League Kids. I will join IBM Finance Transformation as an intern in summer 2027.
 
-> A dashboard should not merely report what happened. It should make the next responsible decision easier.
+## Finance and acquisitions
 
-## Start here
+| Project | What you can explore |
+| --- | --- |
+| [ATLAS at AXA Partners](https://alexanderzaghloul.github.io/portfolio/atlas/) | How I built a reporting workflow for more than 17,900 monthly records across U.S. and Canadian finance operations. Follow a payment exception in the [public demo](https://alexanderzaghloul.github.io/portfolio/atlas-demo/). |
+| [SweetRise acquisition diligence](https://alexanderzaghloul.github.io/portfolio/sweetrise/) | My work on revenue, cost and pricing for Amish Country Farms. An interactive model shows when a price increase can withstand a loss of volume. |
+| [KPI Workbench](https://alexanderzaghloul.github.io/portfolio/kpi-workbench/) | Validate a local payments CSV, inspect late payments, assign follow-up and export the results. |
+| [DealLens](https://alexanderzaghloul.github.io/portfolio/deallens/) | Test an acquisition across 25 scenarios and see how financing and synergies affect earnings per share. |
+| [DataBearer](https://alexanderzaghloul.github.io/portfolio/databearer-case/) | A prototype for understanding who holds your personal data, what access you granted and what happens when permissions change. |
 
-| System | What it does | Evidence |
-|---|---|---|
-| [ATLAS Public Lab](./atlas-case-study/) | KPI reporting, receivables, resolution ownership, PayPath, reconciliation, local import, and controls | Interactive multi-workspace app |
-| [KPI Workbench](./kpi-workbench/) | Local CSV validation, distributions, exceptions, follow-up, and exports | Live dashboard |
-| [DealLens](./deallens/) | Acquisition underwriting, financing, EPS, break-even synergies, and execution risk | 25 live cases · 13 checks |
-| [Covenant//Pulse](./covenant-pulse/) | EBITDA, debt, rate, and covenant stress | 25-case breach map |
-| [Proofline](./proofline/) | KPI lineage, controls, and exception routing | Interactive evidence system |
-| [Memo//Zero](./memo-zero/) | Evidence-weighted investment judgment | Dynamic memo builder |
+## Healthcare
 
-Other live work includes DataBearer, Consent Ledger, Ghostprint, Oracle Self, Capriva, Valyne, AFTERLIGHT, Neon Void, Gematrix, Blackbox Ledger, Counterfactual, Signal Lab, and Dinner Invitation.
+| Case | What you can explore |
+| --- | --- |
+| [Project AETHER](https://alexanderzaghloul.github.io/portfolio/aether/) | My tactile-feedback concept for robotics. The [browser simulation](https://alexanderzaghloul.github.io/portfolio/aether/demo.html) replays three synthetic pressure scenarios. The case includes a proposed bench study. |
+| [Ivy League Kids](https://alexanderzaghloul.github.io/portfolio/healthcare-analytics/) | My internship work with two K–8 reporting streams. An interactive example shows how the denominator can change the interpretation of hourly observations. |
+| [Shared Practices Group](https://alexanderzaghloul.github.io/portfolio/healthcare-investing/) | An independent investment brief on a dental-services business, with public transaction sources and a practice-level break-even sensitivity. |
 
-## About
+The site identifies the assumptions behind each model. The public finance demos and healthcare reporting examples use synthetic data. The [full project directory](https://alexanderzaghloul.github.io/portfolio/#systems) includes additional finance, privacy, software and interactive projects.
 
-I am a DePaul University student studying Philosophy with minors in Finance and Data Analytics. Philosophy trained me to question assumptions; finance and analytics gave me ways to test them; software lets me turn the answer into something usable.
-
-**Toolkit:** JavaScript, Python, HTML/CSS, SQL, financial modeling, KPI reporting, data validation, workflow design, data governance, responsible AI, and product strategy.
-
-[Live portfolio](https://alexanderzaghloul.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/alexander-zaghloul/) · [Email](mailto:azaghlou@depaul.edu)
-
-## Public-data boundary
-
-Every public demonstration uses synthetic, hypothetical, or user-entered information. Employer-confidential code, customer data, credentials, proprietary source files, and private business logic are intentionally excluded.
+[Résumé](https://alexanderzaghloul.github.io/portfolio/assets/Alexander_Zaghloul_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/alexander-zaghloul/) · [Email](mailto:azaghlou@depaul.edu)
